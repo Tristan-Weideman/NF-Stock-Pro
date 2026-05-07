@@ -1,0 +1,44 @@
+{
+  "name": "StockCount",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Reference to the product"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Product name for display"
+    },
+    "sku": {
+      "type": "string",
+      "description": "Product SKU"
+    },
+    "counted_quantity": {
+      "type": "number",
+      "description": "Physical count quantity"
+    },
+    "system_quantity": {
+      "type": "number",
+      "description": "What the system showed before count"
+    },
+    "variance": {
+      "type": "number",
+      "description": "Difference between counted and system"
+    },
+    "count_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of physical count"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Notes about discrepancies"
+    }
+  },
+  "required": [
+    "product_id",
+    "counted_quantity",
+    "count_date"
+  ]
+}

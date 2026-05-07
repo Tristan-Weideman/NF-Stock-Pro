@@ -1,0 +1,80 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the sock product"
+    },
+    "sku": {
+      "type": "string",
+      "description": "Unique SKU code"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "ankle",
+        "crew",
+        "knee_high",
+        "no_show",
+        "compression",
+        "novelty"
+      ],
+      "description": "Sock category"
+    },
+    "color": {
+      "type": "string",
+      "description": "Primary color/pattern"
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "description": "Sock size"
+    },
+    "price": {
+      "type": "number",
+      "description": "Retail price"
+    },
+    "cost": {
+      "type": "number",
+      "description": "Cost price"
+    },
+    "current_stock": {
+      "type": "number",
+      "default": 0,
+      "description": "Current stock quantity"
+    },
+    "low_stock_threshold": {
+      "type": "number",
+      "default": 10,
+      "description": "Alert when stock falls below this"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Product image URL"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "discontinued",
+        "out_of_stock"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "name",
+    "sku",
+    "category",
+    "size",
+    "price",
+    "current_stock"
+  ]
+}
